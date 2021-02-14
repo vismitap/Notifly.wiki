@@ -20,6 +20,7 @@
      ```
   
   2. Setting up the distros.
+
      A Linux distribution (often abbreviated as distro) is an operating system made from a software collection that is based upon the Linux kernel and, 
      often, a package management system. To know more about distros visit [this website](https://en.wikipedia.org/wiki/Linux_distribution)
      * Termux :
