@@ -3,3 +3,5 @@
 # Installation
 * Telegram
 * Discord
+* Slack
+* TensorFlow Integregation
