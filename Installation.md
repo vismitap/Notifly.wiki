@@ -46,4 +46,4 @@
        ```
        pip3 install notifly
        ```
-You are all set!🤩🎉 Let's explore the social platform now. Go to [next page]()
+    You are all set!🤩🎉 Let's explore the social platform now. Go to [next page]()
