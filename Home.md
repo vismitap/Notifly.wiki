@@ -16,4 +16,4 @@ over platforms like:
 * Discord
 * Slack
 
-Sounds interesting? Head on to the next page to know more!✨✨
+Sounds interesting? Head on to the [next page](https://github.com/vismitap/Notifly/wiki/Installation) to know more!✨✨
