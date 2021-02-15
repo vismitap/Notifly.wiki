@@ -6,19 +6,19 @@ To run the script and unleash the magic you will have to do some setup here too 
 
 ## Bot Setup 🤖🎉✨
 
-* Create a Bot on Telegram. 🤖✅
+✅ Create a Bot on Telegram. 🤖
   
     Search and go to `_@Botfather_`.
 
-* Send `/mybots` to `_@Botfather_`. ✅
+✅ Send `/mybots` to `_@Botfather_`. 
 
-* Give a suitable name to your Bot. ✅
+✅ Give a suitable name to your Bot.
   
-* Give a suitable Username to your Bot. ✅
+✅ Give a suitable Username to your Bot. 
    
    For eg: `<name>_bot`
 
-* Create a new group or add a Bot to an existing group by searching your Bot's name. ✅
+✅ Create a new group or add a Bot to an existing group by searching your Bot's name. 
     
     Remember, for this you will need access to deploy the bot on the group.
 
@@ -26,7 +26,7 @@ To run the script and unleash the magic you will have to do some setup here too 
   
     Contact the Admin of your group if you do not have access.
 
-* Get your Token from `_@Botfather_` by sending this `/token` and save it. ✅
+✅ Get your Token from `_@Botfather_` by sending this `/token` and save it. 
   
     **DO NOT** Share this token with anyone, otherwise, they can access your Bot as they please and you won't have control over your Bot! 
 
