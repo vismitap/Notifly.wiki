@@ -19,7 +19,7 @@ Notifly can be used with Slack too! Truly Flexible! Isn't it?🤩🎉
 ✅ Select OAuth & Permissions from left-sidebar.
 
 ✅ Under `Scopes` > `Bot Token Scopes` click `Add an OAuth Scope` and add the following scopes,
-`chat:write`   `chat:write.public`   `files:write`   `users:write`.
+   `chat:write`   `chat:write.public`   `files:write`   `users:write`.
 
 ✅ Scroll up, under OAuth Tokens for Your Team _copy the Bot User OAuth Access Token_ to use in sample code.
 
