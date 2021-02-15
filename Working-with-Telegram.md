@@ -1,4 +1,4 @@
-# Telegram Bot Integration with Notifly✨
+## Telegram Bot Integration with Notifly✨
 
 You are on the way to get your [Telegram](https://telegram.org/) bot to do things on your behalf with the Notifly script!🤩
 
@@ -49,4 +49,4 @@ To run the script and unleash the magic you will have to do some setup here too 
 
 * Run the code. 🏃‍♀️🏃‍♂️
   Voila! Check your group now! ✨✨
-  You have successfully send media via your terminal with Notifly! Checkout Notifly with other platforms too! Go to [next page]()
+  You have successfully send media via your terminal with Notifly! Checkout Notifly with other platforms too! Go to the [next page]()
