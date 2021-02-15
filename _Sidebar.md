@@ -4,6 +4,6 @@
 * [Prerequisites](https://github.com/vismitap/Notifly/wiki/installation)
 # Social Platforms
 * [Telegram](https://github.com/vismitap/Notifly/wiki/Working-with-Telegram)
-* [Discord](https://github.com/vismitap/Notifly/wiki/Discord-Integration-with-Notifly)
+* [Discord](https://github.com/vismitap/Notifly/wiki/Working-with-Discord)
 * [Slack]()
 * TensorFlow Integregation
