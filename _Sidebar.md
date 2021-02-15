@@ -6,4 +6,4 @@
 * [Telegram](https://github.com/vismitap/Notifly/wiki/Working-with-Telegram)
 * [Discord](https://github.com/vismitap/Notifly/wiki/Working-with-Discord)
 * [Slack](https://github.com/vismitap/Notifly/wiki/Working-with-Slack)
-* [TensorFlow Integregation](https://github.com/vismitap/Notifly/wiki/Working-with-TensorFlow)
+* [TensorFlow Integration](https://github.com/vismitap/Notifly/wiki/Working-with-TensorFlow)
