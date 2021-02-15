@@ -45,7 +45,7 @@ To run the script and unleash the magic you will have to do some setup here too 
   ```
 * Make some changes to the code. 🛠
   
-  REPLACE the contents inside `''` with your customized values like your BOT Token, message you want to send in the group via the bot, and so on.
+  REPLACE the contents inside `''` with your customized values like your `BOT Token`, `message` you want to send in the group via the bot, and so on.
 
 * Run the code. 🏃‍♀️🏃‍♂️
   Voila! Check your group now! ✨✨
