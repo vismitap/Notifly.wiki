@@ -28,4 +28,4 @@
     model.fit(callbacks=[MyNotifierCallback()])
    ```  
 
-And Done! That's it! 🎉✌ We hope you enjoy using Notlify and make Bots even more fun!🤝🎉
+And Done! That's it! 🎉✌ We hope you enjoy using Notifly and make Bots even more fun!🤝🎉
