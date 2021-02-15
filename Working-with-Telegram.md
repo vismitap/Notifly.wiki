@@ -32,7 +32,7 @@ To run the script and unleash the magic you will have to do some setup here too 
 
 ## Witness the Magic! 🤩✨
 
-* Create a sample `.py` file and paste the following code. 💻💖
+* Create a `sample.py` file and paste the following code. 💻💖
 
   ```
   from notifly import telegram        #import the package    
