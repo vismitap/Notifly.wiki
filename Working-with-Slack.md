@@ -1,4 +1,4 @@
-# Slack Bot Integration with Notifly✨
+## Slack Bot Integration with Notifly✨
 Notifly can be used with Slack too! Truly Flexible! Isn't it?🤩🎉
 
 ## Slack Setup 🛠💻✨
