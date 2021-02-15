@@ -30,7 +30,7 @@ To run the script and unleash the magic you will have to do some setup here too 
   
     **DO NOT** Share this token with anyone, otherwise, they can access your Bot as they please and you won't have control over your Bot! 
 
-## Witness the Magic! 🤩✨
+## Unleash the Magic! 🤩✨
 
 * Create a `sample.py` file and paste the following code. 💻💖
 
