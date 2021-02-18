@@ -1,6 +1,8 @@
 ## TensorFlow Integration with Notifly 🤩💖
   Setting this up is the easiest of all! We have explored the social platforms and now comes some TensorFlow!
-  
+
+Assuming that you know about creating discord webhooks, follow the further instructions. If you are not aware of webhooks, head on to [Discord wiki page](https://github.com/vismitap/Notifly/wiki/Working-with-Discord)✌.
+ 
 ✅ Plug and play feature for your tensorflow callbacks  
 
    ```
