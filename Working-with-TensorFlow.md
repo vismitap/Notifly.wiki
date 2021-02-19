@@ -41,7 +41,7 @@ Assuming that you know about creating discord webhooks, follow the further instr
 
 That's it! 🎉✌ 
 
-✨Not just Discord, we can integrate TensorFlow with other social media platforms like Slack and Telegram. Just remember to import the right package and paste Auth Key for Telegram and webhook for Slack. Refer [Telegram wiki](https://github.com/vismitap/Notifly/wiki/Working-with-Telegram) and [Slack wiki](https://github.com/vismitap/Notifly/wiki/Working-with-Slack) for more instructions.
+✨Not just `Discord`, we can integrate `TensorFlow` with other social media platforms like `Slack` and `Telegram` too. Just remember to import the right package and paste Auth Key for Telegram and webhook for Slack. Refer [Telegram wiki](https://github.com/vismitap/Notifly/wiki/Working-with-Telegram) and [Slack wiki](https://github.com/vismitap/Notifly/wiki/Working-with-Slack) for more instructions.
 
 TensorFlow Integration can track the following ✨:
 
