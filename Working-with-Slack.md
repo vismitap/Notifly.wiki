@@ -35,4 +35,4 @@ Notifly can be used with Slack too! Truly Flexible! Isn't it?🤩🎉
   x.send_file("image or file address")      #send image/file
   ```
 * Run the code! Done and Dusted!🤩🎉
-  Go to the [next page](https://github.com/vismitap/Notifly/wiki/Working-with-TensorFlow) to explore the TensorFlow Integration!🤩✌
+  Go to the [next page](https://github.com/rexdivakar/Notifly/wiki/Working-with-TensorFlow) to explore the TensorFlow Integration!🤩✌
