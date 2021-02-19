@@ -21,4 +21,4 @@ If you don't know much about webhooks, visit [Discord webhooks page](https://sup
   x.send_file("image address")       #send image
   ```
 ✅  Run the code.
-Done 😄✌!! That was easy! Isn't it? Continue to the [next page](https://github.com/vismitap/Notifly/wiki/Working-with-Slack) for Integration with Slack!🎉
+Done 😄✌!! That was easy! Isn't it? Continue to the [next page](https://github.com/rexdivakar/Notifly/wiki/Working-with-Slack) for Integration with Slack!🎉
