@@ -1,7 +1,7 @@
 ## TensorFlow Integration with Notifly 🤩💖
   Setting this up is the easiest of all! We have explored the social platforms and now comes some TensorFlow!
 
-Assuming that you know about creating discord webhooks, follow the further instructions. If you are not aware of webhooks, head on to [Discord wiki page](https://github.com/vismitap/Notifly/wiki/Working-with-Discord)✌.
+Assuming that you know about creating discord webhooks, follow the further instructions. If you are not aware of webhooks, head on to [Discord wiki page](https://github.com/rexdivakar/Notifly/wiki/Working-with-Discord)✌.
 ✅ This works best for GPU enabled devices. If you are working on [Google Collab](https://colab.research.google.com/), don't forget to enable GPU by going to Runtime > Change runtime type > select GPU in hardware accelerator.
 
 ✅ Use the following code for your tensorflow callbacks and replace just one thing ie: webhook link 
@@ -41,7 +41,7 @@ Assuming that you know about creating discord webhooks, follow the further instr
 
 That's it! 🎉✌ 
 
-✨Not just `Discord`, we can integrate `TensorFlow` with other social media platforms like `Slack` and `Telegram` too. Just remember to import the right package and paste Auth Key for Telegram and webhook for Slack. Refer [Telegram wiki](https://github.com/vismitap/Notifly/wiki/Working-with-Telegram) and [Slack wiki](https://github.com/vismitap/Notifly/wiki/Working-with-Slack) for more instructions.
+✨Not just `Discord`, we can integrate `TensorFlow` with other social media platforms like `Slack` and `Telegram` too. Just remember to import the right package and paste Auth Key for Telegram and webhook for Slack. Refer [Telegram wiki](https://github.com/rexdivakar/Notifly/wiki/Working-with-Telegram) and [Slack wiki](https://github.com/rexdivakar/Notifly/wiki/Working-with-Slack) for more instructions.
 
 TensorFlow Integration can track the following ✨:
 
