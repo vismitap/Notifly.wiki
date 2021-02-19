@@ -57,7 +57,7 @@ TensorFlow Integration can track the following ✨:
 
 🎯 Unused GPU memory
 
-🎯 training loss and accuracy
+🎯 Training loss and accuracy
 
 ## Some Trivia about the code for the curious cats 🤔🤩:
 
