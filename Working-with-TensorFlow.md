@@ -59,7 +59,7 @@ TensorFlow Integration can track the following ✨:
 
 🎯 training loss and accuracy
 
-## Some Trivia about code for the curious cats 🤔🤩:
+## Some Trivia about the code for the curious cats 🤔🤩:
 
  `def notify_on_epoch_begin(self, epoch_interval, graph_interval, hardware_stats_interval):` helps to send messages like: 
 
