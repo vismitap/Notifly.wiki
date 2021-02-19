@@ -41,4 +41,4 @@
        ```
        pip3 install notifly
        ```
-    You are all set!🤩🎉 Let's explore the social platforms now. Go to the [next page](https://github.com/vismitap/Notifly/wiki/Working-with-Telegram)
+    You are all set!🤩🎉 Let's explore the social platforms now. Go to the [next page](https://github.com/rexdivakar/Notifly/wiki/Working-with-Telegram)
