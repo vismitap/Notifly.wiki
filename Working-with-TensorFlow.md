@@ -39,4 +39,35 @@ Assuming that you know about creating discord webhooks, follow the further instr
     
 ![Collab](https://i.imgur.com/tI85Xis.png)
 
-That's it! 🎉✌ We hope you enjoy using Notifly and make bots even more fun!🤝🎉
+That's it! 🎉✌ 
+
+✨Not just Discord, we can integrate TensorFlow with other social media platforms like Slack and Telegram. Just remember to import the right package and paste Auth Key for Telegram and webhook for Slack. Refer [Telegram wiki](https://github.com/vismitap/Notifly/wiki/Working-with-Telegram) and [Slack wiki](https://github.com/vismitap/Notifly/wiki/Working-with-Slack) for more instructions.
+
+TensorFlow Integration can track the following ✨:
+
+🎯 CPU usage on each epoch
+
+🎯 RAM usage
+
+🎯 GPU usage
+
+🎯 GPU Temp
+
+🎯 GPU Memory usage
+
+🎯 Unused GPU memory
+
+🎯 training loss and accuracy
+
+## Some Trivia about code for the curious cats 🤔🤩:
+
+ `def notify_on_epoch_begin(self, epoch_interval, graph_interval, hardware_stats_interval):` helps to send messages like: 
+
+✅ graph_interval
+
+✅ epoch_interval
+
+✅ hardware_stats_interval
+
+Awesome right? ✨ Keep using Notifly and make it more awesome! Oh! We are open for your contributions too! 🤩 Please refer the [CONTRIBUTING.md](https://github.com/rexdivakar/Notifly/blob/main/CONTRIBUTING.md) before raising a PR!
+We hope you enjoy using Notifly and make bots even more fun!🤝🎉
