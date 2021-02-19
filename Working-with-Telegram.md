@@ -47,4 +47,4 @@ To run the script and unleash the magic you will have to do some setup here too 
 
 * Run the code. 🏃‍♀️🏃‍♂️
   Voila! Check your group now! ✨✨
-  You have successfully send media via your terminal with Notifly! Checkout Notifly with other platforms too! Go to the [next page](https://github.com/vismitap/Notifly/wiki/Working-with-Discord)
+  You have successfully sent media via your terminal with Notifly! Checkout Notifly with other platforms too! Go to the [next page](https://github.com/rexdivakar/Notifly/wiki/Working-with-Discord)
